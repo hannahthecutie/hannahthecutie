@@ -1,11 +1,43 @@
-### hi, i'm hannah UwU
+<div align="center">
 
-just a rookie messing around with custom ROMs (mostly trying to build stuff for my redmi 13c `gale` right now), trying out linux / windows / hackintosh, and small arduino projects >~<
+# Hi, I'm Hannah (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
 
-still learning as i go, mostly breaking things and figuring out how to unbreak them
+**Custom ROMs • Linux / Windows / Hackintosh • Arduino >~<**
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
-![Hackintosh](https://img.shields.io/badge/Hackintosh-000000?style=flat-square&logo=apple&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Android](https://img.shields.io/badge/Android-Custom_ROMs-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
+![Hackintosh](https://img.shields.io/badge/Hackintosh-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+</div>
+
+---
+
+### About Me (✿◠‿◠)
+
+Hii! I'm into messing around with custom ROMs, hopping between different operating systems (Linux, Windows, Hackintosh), and building small Arduino projects. Still pretty new to all of this and learning as I go—mostly by breaking stuff and figuring out how to fix it >~<
+
+- **Custom ROMs:** Tinkering with LineageOS / BlueOS builds and device trees (currently Redmi 13C / `gale`) UwU
+- **OS & Bootloaders:** Linux setups, Windows tweaking, and Hackintosh tinkering (˶˃ ᵕ ˂˶)
+- **Arduino:** Small electronics and microcontroller side projects ✧
+
+---
+
+### What I Tinker With (•̀ᴗ•́)و ̑̑
+
+<div align="center">
+
+| Area | Stuff |
+| :--- | :--- |
+| **Android** | LineageOS, BlueOS, GitHub Actions |
+| **OS** | Linux, Windows, Hackintosh |
+| **Hardware** | Arduino IDE, sensors & small DIY builds |
+
+</div>
+
+<div align="center">
+
+*thanks for stopping by! UwU*
+
+</div>

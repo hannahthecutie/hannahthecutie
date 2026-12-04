@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Hannah
+# Hi, I'm Hannah (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
 
-**Custom ROMs • Linux / Windows / Hackintosh • Arduino**
+**Custom ROMs • Linux / Windows / Hackintosh • Arduino >~<**
 
 ![Android](https://img.shields.io/badge/Android-Custom_ROMs-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -14,17 +14,17 @@
 
 ---
 
-### About Me
+### About Me (✿◠‿◠)
 
-I'm into messing around with custom ROMs, trying out different operating systems (Linux, Windows, Hackintosh), and building small Arduino projects. Still pretty new to all of this and learning as I go, mostly by breaking stuff and figuring out how to fix it.
+Hii! I'm into messing around with custom ROMs, hopping between different operating systems (Linux, Windows, Hackintosh), and building small Arduino projects. Still pretty new to all of this and learning as I go—mostly by breaking stuff and figuring out how to fix it >~<
 
-- **Custom ROMs:** Tinkering with LineageOS / BlueOS builds and device trees (currently Redmi 13C / `gale`).
-- **OS & Bootloaders:** Linux setups, Windows tweaking, and Hackintosh tinkering.
-- **Arduino:** Small electronics and microcontroller side projects.
+- **Custom ROMs:** Tinkering with LineageOS / BlueOS builds and device trees (currently Redmi 13C / `gale`) UwU
+- **OS & Bootloaders:** Linux setups, Windows tweaking, and Hackintosh tinkering (˶˃ ᵕ ˂˶)
+- **Arduino:** Small electronics and microcontroller side projects ✧
 
 ---
 
-### What I Tinker With
+### What I Tinker With (•̀ᴗ•́)و ̑̑
 
 <div align="center">
 
@@ -33,5 +33,11 @@ I'm into messing around with custom ROMs, trying out different operating systems
 | **Android** | LineageOS, BlueOS, GitHub Actions |
 | **OS** | Linux, Windows, Hackintosh |
 | **Hardware** | Arduino IDE, sensors & small DIY builds |
+
+</div>
+
+<div align="center">
+
+*thanks for stopping by! UwU*
 
 </div>

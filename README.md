@@ -18,7 +18,7 @@
 
 Hii! I'm into messing around with custom ROMs, hopping between different operating systems (Linux, Windows, Hackintosh), and building small Arduino projects. Still pretty new to all of this and learning as I go—mostly by breaking stuff and figuring out how to fix it >~<
 
-- **Custom ROMs:** Tinkering with LineageOS / BlueOS builds and device trees (currently Redmi 13C / `gale`) UwU
+- **Custom ROMs:** Tinkering with General A17 custom roms and device trees (currently Redmi 13C / `gale`) UwU
 - **OS & Bootloaders:** Linux setups, Windows tweaking, and Hackintosh tinkering (˶˃ ᵕ ˂˶)
 - **Arduino:** Small electronics and microcontroller side projects ✧
 

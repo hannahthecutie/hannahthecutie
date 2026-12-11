@@ -30,7 +30,7 @@ Hii! I'm into messing around with custom ROMs, hopping between different operati
 
 | Area | Stuff |
 | :--- | :--- |
-| **Android** | LineageOS, BlueOS, GitHub Actions |
+| **Android** | custom roms, KSU/Magisk modules , GitHub Actions |
 | **OS** | Linux, Windows, Hackintosh |
 | **Hardware** | Arduino IDE, sensors & small DIY builds |
 
